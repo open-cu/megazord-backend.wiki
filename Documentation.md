@@ -1,51 +1,46 @@
-### Project Documentation Template
+### Документация Проекта
 
-#### Project Name: [Your Project Name]
-
----
-
-#### Overview
-
-Provide a brief overview of the project, including its purpose, goals, and scope.
-
-#### Current State
-
-Describe the current state of the project. Include details on what has been implemented, what is in progress, and any immediate next steps.
+#### MEGAZORD
 
 ---
 
-### Diagram
+#### Обзор
 
-![Current State Diagram](upload_chart_megazord.png)
+Платформа, которая позволяет администрировать командные соревнование в части создания и менеджмента команд
 
-*Figure: Current State of the Project*
+#### Текущее состояние
 
----
-
-#### Components
-
-1. **Registration**
-   - Describe the registration process.
-   - Include details on roles, registration flow, and any specific functionalities.
-
-2. **Hackathons**
-   - Detail the process for participating and organizing hackathons.
-   - Mention the steps for profile editing, creating hackathons, inviting participants, and viewing teams.
-
-3. **Participation**
-   - Explain the participation process.
-   - Include how users select teams, apply for positions, and receive invitations.
+Django-проект с олимпиады PROD
 
 ---
 
-#### Next Steps
+### Диаграмма
 
-List the upcoming tasks, enhancements, or next phases for the project.
+![chart_megazord](https://github.com/user-attachments/assets/bf9865ad-faae-4111-ade9-507a13988ab5)
+
 
 ---
 
-#### References
+#### Компоненты
 
-Include any relevant links, documentation, or references for further information.
+1. **Регистрация**
+   - Опишите процесс регистрации.
+   - Включите детали о ролях, процессе регистрации и любых специфических функциях.
 
+2. **Хакатоны**
+   - Опишите процесс участия и организации хакатонов.
+   - Укажите шаги для редактирования профиля, создания хакатонов, приглашения участников и просмотра команд.
 
+3. **Участие**
+   - Объясните процесс участия.
+   - Включите, как пользователи выбирают команды, подают заявки на вакансии и получают приглашения.
+
+---
+
+#### Следующие шаги
+
+Читай task board
+
+---
+
+#### Ссылки
