@@ -17,6 +17,8 @@
 Перейдите в директорию с проектом:
 `cd megazord-backend`
 
+# 4.5. Создайте и заполните .env(опционально)
+
 # 5. Запуск Docker Compose
 Запустите Docker Compose для развертывания всех необходимых сервисов:
 `docker-compose --env-file .env up --build`
