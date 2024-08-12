@@ -19,7 +19,7 @@
 
 # 5. Запуск Docker Compose
 Запустите Docker Compose для развертывания всех необходимых сервисов:
-`docker-compose up`
+`docker-compose --env-file .env up --build`
 
 # 6. Открытие проекта в браузере
 Откройте браузер и перейдите по адресу:
